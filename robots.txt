@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Explicitly welcome search & answer-engine crawlers for product discovery (SEO / AEO / GEO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://russodope.github.io/sitemap.xml
